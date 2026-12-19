@@ -1,0 +1,51 @@
+1
+00:00:00,000 --> 00:00:21,000
+Welcome to AP Guardian AI 2.0 — an autonomous, self-learning financial investigation platform that sees every document, connects every transaction, remembers every incident, and protects every payment.
+
+2
+00:00:21,000 --> 00:00:41,000
+On the Executive Command Dashboard, every KPI comes from PostgreSQL and SQLAlchemy using Decimal arithmetic, showing total exposure, vendor spend vs disputed amounts, payment maturity forecasts, and early-payment discounts.
+
+3
+00:00:41,000 --> 00:01:03,000
+In Document Intelligence, AP Guardian reads PDFs and scanned images via Docling, PyMuPDF, RapidOCR, and a Gemini or Qwen Vision adapter—retaining page numbers, confidence scores, and real normalized bounding boxes.
+
+4
+00:01:03,000 --> 00:01:23,000
+Signature Scenario A: Apex Electronics bills 100 laptops (INR 45,00,000), matching the PO. However, our multimodal engine inspects the scanned Goods Receipt Note and uncovers a critical handwritten contradiction.
+
+5
+00:01:23,000 --> 00:01:48,000
+In the Split-Screen Workspace, RapidOCR highlights "12 boxes damaged, 88 accepted" directly on the GRN scan. FastMCP ERP calls verify INR 5,40,000 disputed value, recommend partial pay for 88 units, and pause on a LangGraph checkpoint.
+
+6
+00:01:48,000 --> 00:02:08,000
+Signature Scenario B: Nexus Cloud Components has approved domain vendor-billing.com and HDFC ****4821. An incoming email from lookalike vendor-billing.co requests urgent remittance to ICICI ****9904.
+
+7
+00:02:08,000 --> 00:02:30,000
+In the Fraud and BEC Centre, AP Guardian flags the lookalike domain, places INR 18,50,000 on hold, blocks the untrusted phone number inside the email, and gates all outbound vendor emails behind human approval.
+
+8
+00:02:30,000 --> 00:02:50,000
+In the Voice Verification Centre, only a CFO or AP Manager can initiate a Twilio Programmable Voice call to the vendor's pre-registered VP of Finance—never revealing existing bank details.
+
+9
+00:02:50,000 --> 00:03:16,000
+Signature Scenario C: ABC Technologies overcharges INR 1,200 vs contracted INR 1,000/unit across 250 units (INR 50,000 discrepancy). Memory vs No-Memory proves Hindsight recalls prior incident INV-2025-8812.
+
+10
+00:03:16,000 --> 00:03:37,000
+Hindsight isolates memory banks per organization and vendor, executing retain, recall, and reflect plus Memory Conflict Detection—always prioritizing current verified contracts and active policies.
+
+11
+00:03:37,000 --> 00:03:58,000
+In the Human Approval Centre, paused LangGraph checkpoints enforce RBAC (CFO for BEC) and resume seamlessly when approved, retaining the verified outcome back into Hindsight.
+
+12
+00:03:58,000 --> 00:04:20,000
+In the Financial Relationship Graph, AP Guardian flags three sub-1L split invoices from Vertex Logistics and uses Neo4j GraphRAG to expose a shared bank account and address with Orion Freight.
+
+13
+00:04:20,000 --> 00:04:41,000
+Analytics tracks Benford's Law digit anomalies, risk histograms, and measured evaluation benchmarks. One financial incident teaches AP Guardian; the next proves that it learned.
